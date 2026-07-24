@@ -1,1 +1,3 @@
 # Trendify-AI
+
+project
