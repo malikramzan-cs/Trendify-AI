@@ -1,0 +1,1 @@
+"""TrendifyAI — Services Package"""

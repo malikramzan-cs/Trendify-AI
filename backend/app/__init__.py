@@ -1,0 +1,1 @@
+# TrendifyAI Backend Application Package
