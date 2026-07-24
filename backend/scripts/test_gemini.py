@@ -3,7 +3,7 @@ from google.genai import types
 from PIL import Image
 import io
 
-client = genai.Client(api_key="AIzaSyBkncKNwTZV8rKE0MccSRA8d6tR9klIGj8")
+client = genai.Client(api_key="AIzaSyB8***************")
 
 img = Image.new("RGB", (1024, 1024), color="white")
 mask = Image.new("L", (1024, 1024), color=255)
